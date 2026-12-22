@@ -1,0 +1,29 @@
+{
+  "name": "Duty Schedule Bot",
+  "summary": {
+    "en": "Multi-team duty roster bot for Telegram with service polls, replacement search, reminders and two-way channel mirroring with MAX.",
+    "ru": "Бот расписаний служений для нескольких команд в Telegram: опросы служителей, поиск замен, напоминания и зеркало постов с MAX."
+  },
+  "downloadLine": {
+    "en": "duty rosters, volunteer polls, replacements, reminders, Telegram and MAX sync",
+    "ru": "графики дежурств, опросы и замены, напоминания, публикация в Telegram и MAX"
+  },
+  "highlights": [
+    {
+      "en": "Polls all eligible volunteers for a slot and assigns it to the first confirmation; a decline triggers one-by-one replacement search with curator escalation when none remain.",
+      "ru": "Опрашивает всех подходящих служителей по слоту и отдаёт его первому ответившему; при отказе ищет замену по одному с эскалацией куратору, когда умеющих не осталось."
+    },
+    {
+      "en": "Mirrors posts two-way between Telegram and MAX channels with format-aware fallbacks and loop prevention via mirror_map; runs on aiogram 3 and SQLite in Docker.",
+      "ru": "Зеркалирует посты в обе стороны между каналами Telegram и MAX с адаптацией формата и защитой от циклов через mirror_map; работает на aiogram 3 и SQLite в Docker."
+    }
+  ],
+  "stack": [
+    "Python",
+    "aiogram 3",
+    "SQLite",
+    "Docker",
+    "aiohttp",
+    "GitHub Actions"
+  ]
+}
