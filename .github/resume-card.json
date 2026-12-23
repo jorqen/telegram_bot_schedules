@@ -1,8 +1,8 @@
 {
   "name": "Volunteer Schedule Bot",
   "summary": {
-    "en": "Fork with my scheduling changes for an open-source volunteer media-team scheduler (aiogram 3, SQLite), plus two-way Telegram and MAX mirroring.",
-    "ru": "Форк с моими доработками open-source бота расписаний волонтёрских медиа-команд (aiogram 3, SQLite) и зеркала Telegram и MAX."
+    "en": "Fork of an open-source volunteer media-team scheduler (aiogram 3, SQLite) with my scheduling changes and new tests.",
+    "ru": "Форк open-source бота расписаний волонтёрских медиа-команд (aiogram 3, SQLite) с моими доработками планирования и новыми тестами."
   },
   "downloadLine": {
     "en": "volunteer schedules, min-cost max-flow assignment, replacements, Telegram and MAX sync",
