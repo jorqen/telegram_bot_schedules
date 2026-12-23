@@ -1,21 +1,21 @@
 {
-  "name": "Duty Schedule Bot",
+  "name": "Volunteer Schedule Bot",
   "summary": {
-    "en": "Multi-team duty roster bot for Telegram with service polls, replacement search, reminders and two-way channel mirroring with MAX.",
-    "ru": "Бот расписаний служений для нескольких команд в Telegram: опросы служителей, поиск замен, напоминания и зеркало постов с MAX."
+    "en": "Fork with my scheduling changes for an open-source volunteer media-team scheduler (aiogram 3, SQLite), plus two-way Telegram and MAX mirroring.",
+    "ru": "Форк с моими доработками open-source бота расписаний волонтёрских медиа-команд (aiogram 3, SQLite) и зеркала Telegram и MAX."
   },
   "downloadLine": {
-    "en": "duty rosters, volunteer polls, replacements, reminders, Telegram and MAX sync",
-    "ru": "графики дежурств, опросы и замены, напоминания, публикация в Telegram и MAX"
+    "en": "volunteer schedules, min-cost max-flow assignment, replacements, Telegram and MAX sync",
+    "ru": "графики волонтёрских команд, назначение min-cost max-flow, замены, синхронизация Telegram и MAX"
   },
   "highlights": [
     {
-      "en": "Polls all eligible volunteers for a slot and assigns it to the first confirmation; a decline triggers one-by-one replacement search with curator escalation when none remain.",
-      "ru": "Опрашивает всех подходящих служителей по слоту и отдаёт его первому ответившему; при отказе ищет замену по одному с эскалацией куратору, когда умеющих не осталось."
+      "en": "Implemented responsible and trainee assignment via min-cost max-flow prioritized by service history, with silence escalation and parallel curator candidate offers.",
+      "ru": "Реализовал назначение ответственных и стажёров через min-cost max-flow с приоритетом по истории участия, эскалацией молчания и параллельными предложениями куратора."
     },
     {
-      "en": "Mirrors posts two-way between Telegram and MAX channels with format-aware fallbacks and loop prevention via mirror_map; runs on aiogram 3 and SQLite in Docker.",
-      "ru": "Зеркалирует посты в обе стороны между каналами Telegram и MAX с адаптацией формата и защитой от циклов через mirror_map; работает на aiogram 3 и SQLite в Docker."
+      "en": "Split a monolithic bot.py into domain modules (assignments, scheduler, notifications) and added automated tests for the new scheduling logic.",
+      "ru": "Разделил монолитный bot.py на доменные модули (назначения, расписание, уведомления) и добавил автотесты новой логики планирования."
     }
   ],
   "stack": [
